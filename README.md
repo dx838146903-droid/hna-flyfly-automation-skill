@@ -52,6 +52,18 @@ the Appium server with the UiAutomator2 driver, the bridge APK, the official HNA
 APP, and user-authorized login remain local prerequisites. ADB-only status
 commands do not require Appium.
 
+把下面这段作为 Agent 的启动指令：
+
+```text
+请根据这个 Git 仓库的 README 和最新 Release，自动选择并装载适合当前任务的 Skill，完成依赖安装和环境检查。遇到安装权限、手机授权、无障碍服务、登录验证码或支付操作时暂停并提示我，不要代替我购票或支付。
+```
+
+Use this startup instruction with an Agent:
+
+```text
+Read this repository's README and latest Release, choose and load the Skill that matches my task, then install dependencies and check the environment. Pause and ask me when installation permission, phone authorization, accessibility service, login/OTP, or payment is required. Do not book or pay on my behalf.
+```
+
 ```powershell
 # route planner
 python -m pip install -r requirements.txt

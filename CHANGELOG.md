@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.4
+
+- 在 README 增加可直接交给 Agent 的中英文启动指令。
+- 明确安装权限、手机授权、无障碍服务、登录验证码和支付操作的暂停边界。
+
+English: Added copy-ready Chinese and English Agent startup instructions and
+clarified the pause boundary for installation permissions, phone authorization,
+accessibility, login/OTP, and payment actions.
+
 ## 0.1.3
 
 - 为路线规划 Skill 声明 `openpyxl`，为 APP 查询 Skill 声明 Appium Python 客户端。
