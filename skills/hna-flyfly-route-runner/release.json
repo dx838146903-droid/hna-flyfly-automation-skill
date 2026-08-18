@@ -1,0 +1,7 @@
+{
+  "name": "hna-flyfly-route-runner",
+  "version": "0.1.1",
+  "edition": "hna-flyfly",
+  "bundled_core": "android-a11y-core@0.1.1",
+  "personal_data_embedded": false
+}

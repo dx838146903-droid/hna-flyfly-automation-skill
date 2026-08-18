@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+.env
+secrets/
+credentials/
+cookies/
+screenshots/
+local/
+

@@ -1,0 +1,6 @@
+interface:
+  display_name: "海航飞飞乐控制查询"
+  short_description: "控制海航 APP 查询航线并在预订前停止"
+  default_prompt: "Use $hna-flyfly-query-operator to query supplied HNA FlyFly legs on an authorized Android emulator or device, return sanitized 666/199/availability markers, and stop before booking or payment."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+{
+  "name": "hna-flyfly",
+  "package": "com.rytong.hnair",
+  "product_markers": ["飞飞乐", "666", "快乐飞199", "海航PLUS会员专享"],
+  "booking_stop_labels": ["预订", "立即购买", "提交订单", "支付", "确认出票"],
+  "note": "This is a public adapter profile. Never add login, identity, order, device, or payment data."
+}

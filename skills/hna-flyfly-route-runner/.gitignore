@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.gradle/
+.idea/
+build/
+*.apk
+*.aab
+.env
+*.log
