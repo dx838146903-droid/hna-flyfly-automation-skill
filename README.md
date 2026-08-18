@@ -2,7 +2,7 @@
 
 面向海航飞飞乐、666 权益和快乐飞 199 查询场景的独立开源 Skill。
 
-本仓库只服务海航飞飞乐受众，不包含旅忆 TravelMemo，也不包含通用航司产品。
+本仓库只服务海航飞飞乐受众，不包含任何未公开的商业产品，也不包含通用航司产品。
 它适合希望用 Agent 生成候选航段、再通过用户授权的 Android 模拟器或真机核验
 官方 APP 结果的开发者。
 
@@ -15,7 +15,7 @@
 
 ## 不包含内容
 
-- 不包含旅忆 APP、数据库、旅行记忆和商业化代码。
+- 不包含任何商业产品、数据库、旅行记忆和商业化代码。
 - 不包含身份证、护照、签证、订单、联系方式、账号、Cookie、Token 或设备信息。
 - 不绕过登录、验证码、风控，不点击预订、提交订单或支付。
 
@@ -35,4 +35,3 @@ python skills/hna-flyfly-query-operator/scripts/a11y_flight_runner.py --help
 
 发布 ZIP 位于 [Releases](https://github.com/dx838146903-droid/hna-flyfly-automation-skill/releases)。
 提交前执行 Python 编译、Skill 校验、敏感信息扫描和 ZIP 扫描。
-
