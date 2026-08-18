@@ -5,6 +5,30 @@ description: Standalone Hainan Airlines FlyFly query-control Skill for Android e
 
 # HNA FlyFly Query Operator
 
+## Agent installation
+
+Install the Python client used by APP navigation commands:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+APP navigation commands also require the Appium server and UiAutomator2 driver:
+
+```powershell
+npm install --global appium
+appium driver install uiautomator2
+appium
+```
+
+ADB-only status and accessibility commands do not require Appium. The Agent
+must also verify `adb`, an installed HNA APP, and the included
+accessibility bridge. Build the bridge from
+`external/accessibility-broadcast-dev` with
+`gradlew.bat :app:assembleDebug`, install the generated debug APK locally,
+and ask the user to enable the service. The user completes login and consent
+in the official APP. No credentials or device data belong in the Skill.
+
 This Skill is the execution layer for an already-selected route. It is separate
 from route planning and route-table matching. An Agent supplies the origin,
 destination, date, device target, and optional queue; this Skill controls the

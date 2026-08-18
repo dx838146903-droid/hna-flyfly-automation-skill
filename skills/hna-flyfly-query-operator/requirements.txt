@@ -1,0 +1,3 @@
+# Required by Appium-backed APP navigation commands. ADB-only commands can run
+# without this package, but installing it enables the complete query workflow.
+Appium-Python-Client>=4.0,<6

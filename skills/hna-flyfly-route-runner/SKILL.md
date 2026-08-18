@@ -5,6 +5,19 @@ description: Hainan Airlines FlyFly/666 route-planning and safe live-verificatio
 
 # HNA FlyFly Route Runner
 
+## Agent installation
+
+Install the package requirements before running the matcher:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+The route workbook and visited-city JSON are runtime inputs. Keep them outside
+the Skill directory and never commit them. If the Agent downloads this Skill
+from the Release asset, extract the ZIP, load this `SKILL.md`, and run the
+installation command from the extracted Skill directory.
+
 This edition is independently installable. It bundles the Android runtime
 required for zero-dependency HNA use and declares the bundled core version in
 release.json. The same HNA adapter can target an Android Emulator or a physical

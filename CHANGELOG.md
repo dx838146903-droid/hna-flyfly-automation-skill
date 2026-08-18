@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.3
+
+- 为路线规划 Skill 声明 `openpyxl`，为 APP 查询 Skill 声明 Appium Python 客户端。
+- 增加 Agent 下载、装载和运行时前置条件说明。
+- 增加可复现打包脚本，发布 ZIP 自动排除 `__pycache__`、字节码和本机文件。
+
+English: Declared the runtime Python dependencies, documented Agent loading and
+Android prerequisites, and added reproducible packaging that excludes caches,
+bytecode, and machine-local files.
+
 ## 0.1.2
 
 - 全部公开技术文档增加英文对应说明，保持中文优先。

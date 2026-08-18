@@ -1,0 +1,2 @@
+# Required to read route workbooks supplied at runtime.
+openpyxl>=3.1,<4

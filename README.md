@@ -41,6 +41,34 @@ generates candidates and reads result pages.
 进入对应目录，阅读其中的 `SKILL.md` 和 `README.md`。运行时通过参数提供航线表、
 设备串号和海航 APP 包名；这些信息不写入仓库。
 
+### 给 Agent 的装载方式 | Agent loading
+
+Agent should download the latest ZIP from
+[Releases](https://github.com/dx838146903-droid/hna-flyfly-automation-skill/releases/latest),
+extract the requested Skill, load its `SKILL.md`, and install the local
+`requirements.txt` before running it. The route Skill needs `openpyxl`; the
+query Skill needs `Appium-Python-Client` for APP navigation. Android SDK/ADB,
+the Appium server with the UiAutomator2 driver, the bridge APK, the official HNA
+APP, and user-authorized login remain local prerequisites. ADB-only status
+commands do not require Appium.
+
+```powershell
+# route planner
+python -m pip install -r requirements.txt
+python scripts/route_matcher.py --help
+
+# APP query operator
+python -m pip install -r requirements.txt
+python scripts/a11y_flight_runner.py device-status
+# APP navigation only: install and start Appium separately
+npm install --global appium
+appium driver install uiautomator2
+appium
+```
+
+发布维护者使用 `python tools/build_release.py` 重新生成干净 ZIP；构建器会排除
+`__pycache__`、字节码、APK、AAB、`.git` 和本机缓存。
+
 Enter the relevant Skill directory and read its `SKILL.md` and `README.md`. Supply
 route data, device serial, and the HNA app package at runtime; never commit them.
 
@@ -51,11 +79,11 @@ python skills/hna-flyfly-query-operator/scripts/a11y_flight_runner.py --help
 
 ## 发布与兼容性 | Releases and compatibility
 
-发布 ZIP 位于 [Releases](https://github.com/dx838146903-droid/hna-flyfly-automation-skill/releases)。
+发布 ZIP 位于 [Releases](https://github.com/dx838146903-droid/hna-flyfly-automation-skill/releases/latest)。
 文档以中文优先，同时提供英文对应说明；脚本、JSON 契约和 Agent 入口使用稳定的
 英文标识，便于国内外开发者和不同 Agent 复用。
 
-Download ZIP packages from [Releases](https://github.com/dx838146903-droid/hna-flyfly-automation-skill/releases).
+Download ZIP packages from [Releases](https://github.com/dx838146903-droid/hna-flyfly-automation-skill/releases/latest).
 Chinese is the primary documentation language, with equivalent English guidance.
 Scripts, JSON contracts, and Agent entry points use stable English identifiers for
 cross-language and cross-Agent reuse.

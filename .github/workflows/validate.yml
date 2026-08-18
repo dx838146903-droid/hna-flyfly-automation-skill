@@ -1,0 +1,44 @@
+name: Validate Skills
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install declared Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r skills/hna-flyfly-route-runner/requirements.txt
+          python -m pip install -r skills/hna-flyfly-query-operator/requirements.txt
+      - name: Compile Python sources
+        run: python -m compileall -q skills tools
+      - name: Build clean release archives
+        run: python tools/build_release.py --output-dir dist
+      - name: Check release archives and source privacy boundary
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+
+          forbidden_text = ("C:\\Users\\", "D:\\03.Personal", "BOONRA", "Boonray")
+          for path in Path("skills").rglob("*"):
+              if path.is_file() and path.suffix.lower() not in {".pyc", ".pyo"}:
+                  text = path.read_text(encoding="utf-8", errors="ignore")
+                  assert not any(item.lower() in text.lower() for item in forbidden_text), path
+          for archive_path in Path("dist").glob("*.zip"):
+              with ZipFile(archive_path) as archive:
+                  names = archive.namelist()
+                  assert not any("__pycache__" in name or name.endswith((".pyc", ".pyo", ".apk", ".aab")) for name in names), archive_path
+          PY
