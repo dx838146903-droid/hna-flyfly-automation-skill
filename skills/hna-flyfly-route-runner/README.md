@@ -28,3 +28,11 @@ python scripts/public_flight_probe.py prepare --start YYYY-MM-DD --end YYYY-MM-D
 APP 查询。查询必须逐腿串行，只有真正到达结果页才记录 666、快乐飞 199 或余票
 标记，并在预订前停止。两个 Skill 都包含所需的 Android 运行时脚本，不要求安装
 通用航司仓库。
+
+## English summary
+
+This Skill reads runtime route data, applies FlyFly benefit and date rules, ranks
+candidates, and hands selected legs to the HNA query Skill. It must verify one leg at
+a time, record 666/Happy Fly 199 markers only on a real result page, and stop before
+booking. Route files, travel history, family locations, and device details are
+runtime-only inputs.

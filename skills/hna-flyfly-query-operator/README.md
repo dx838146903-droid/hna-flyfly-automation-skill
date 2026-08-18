@@ -35,3 +35,10 @@ python scripts/a11y_flight_runner.py app-query `
 - 规划候选：`hna-flyfly-route-runner`
 
 通用航司 Android 能力属于独立仓库，不是本产品线的安装前置依赖。
+
+## English summary
+
+This Skill launches the authorized HNA app on an Android emulator or physical device,
+selects origin, destination, and date, reads sanitized 666/Happy Fly 199 markers, and
+stops before booking. Login, OTP, identity confirmation, order submission, and payment
+remain user-controlled. Runtime queues and device identifiers are never committed.

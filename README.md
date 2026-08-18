@@ -2,36 +2,64 @@
 
 面向海航飞飞乐、666 权益和快乐飞 199 查询场景的独立开源 Skill。
 
-本仓库只服务海航飞飞乐受众，不包含任何未公开的商业产品，也不包含通用航司产品。
-它适合希望用 Agent 生成候选航段、再通过用户授权的 Android 模拟器或真机核验
-官方 APP 结果的开发者。
+An independent open-source Skill family for Hainan Airlines FlyFly, 666 benefits,
+and Happy Fly 199 query workflows.
 
-## 包含内容
+本仓库只服务海航飞飞乐受众，不包含任何未公开的商业产品，也不包含通用航司产品。
+
+This repository is dedicated to the HNA FlyFly audience. It does not include any
+unpublished commercial product or carrier-neutral airline tooling.
+
+## 包含内容 | Included
 
 - `hna-flyfly-route-runner`：读取运行时航线表、应用权益和日期规则、生成候选。
 - `hna-flyfly-query-operator`：控制官方海航 APP 查询城市、日期和 666/199 结果。
+- `hna-flyfly-route-runner`: reads runtime route data, applies benefit/date rules,
+  and generates candidates.
+- `hna-flyfly-query-operator`: controls the authorized HNA app to query cities,
+  dates, and 666/199 result markers.
 
 两个 Skill 可以分别安装；规划和实时查询也可以由不同 Agent 分工调用。
+The two Skills can be installed independently and invoked by separate Agents.
 
-## 不包含内容
+## 不包含内容 | Excluded
 
 - 不包含任何商业产品、数据库、旅行记忆和商业化代码。
 - 不包含身份证、护照、签证、订单、联系方式、账号、Cookie、Token 或设备信息。
 - 不绕过登录、验证码、风控，不点击预订、提交订单或支付。
+- No commercial product code, database, travel memory, or monetization logic.
+- No identity documents, passport/visa data, orders, contacts, accounts, cookies,
+  tokens, or device identifiers.
+- No login, OTP, risk-control, booking, order submission, or payment bypass.
 
 用户在官方 APP 内完成登录和最终购票；本项目只生成候选和读取结果页。
+The user completes login and final purchase in the official app; this project only
+generates candidates and reads result pages.
 
-## 快速开始
+## 快速开始 | Quick start
 
 进入对应目录，阅读其中的 `SKILL.md` 和 `README.md`。运行时通过参数提供航线表、
 设备串号和海航 APP 包名；这些信息不写入仓库。
+
+Enter the relevant Skill directory and read its `SKILL.md` and `README.md`. Supply
+route data, device serial, and the HNA app package at runtime; never commit them.
 
 ```powershell
 python skills/hna-flyfly-route-runner/scripts/route_matcher.py --help
 python skills/hna-flyfly-query-operator/scripts/a11y_flight_runner.py --help
 ```
 
-## 发布
+## 发布与兼容性 | Releases and compatibility
 
 发布 ZIP 位于 [Releases](https://github.com/dx838146903-droid/hna-flyfly-automation-skill/releases)。
+文档以中文优先，同时提供英文对应说明；脚本、JSON 契约和 Agent 入口使用稳定的
+英文标识，便于国内外开发者和不同 Agent 复用。
+
+Download ZIP packages from [Releases](https://github.com/dx838146903-droid/hna-flyfly-automation-skill/releases).
+Chinese is the primary documentation language, with equivalent English guidance.
+Scripts, JSON contracts, and Agent entry points use stable English identifiers for
+cross-language and cross-Agent reuse.
+
 提交前执行 Python 编译、Skill 校验、敏感信息扫描和 ZIP 扫描。
+Run Python compilation, Skill validation, sensitive-data scanning, and ZIP scanning
+before submitting changes.

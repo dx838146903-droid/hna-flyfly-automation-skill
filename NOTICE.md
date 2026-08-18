@@ -4,3 +4,8 @@
 
 Android 无障碍桥接示例位于各 Skill 的 `external/` 目录，并保留其原始许可证。
 
+## English
+
+This is an independent community tool. It is not affiliated with Hainan Airlines,
+FlyFly, Happy Fly, or any ticketing platform. Accessibility bridge examples are kept
+under each Skill's `external/` directory with their original licenses.

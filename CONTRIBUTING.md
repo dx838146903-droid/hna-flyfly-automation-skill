@@ -11,3 +11,13 @@
 2. 敏感信息与本地路径扫描。
 3. ZIP 内容扫描和 `git diff --check`。
 
+## English
+
+Contributions are welcome for HNA FlyFly rule adapters, Android accessibility
+compatibility, and documentation. Do not submit real route files, travel memory,
+identity documents, orders, login state, cookies, tokens, screenshots, or absolute
+local paths. Login, inventory confirmation, and purchase remain inside the official
+app under user control.
+
+Before submitting, run Python compilation, Skill validation, sensitive-data scanning,
+ZIP scanning, and `git diff --check`.

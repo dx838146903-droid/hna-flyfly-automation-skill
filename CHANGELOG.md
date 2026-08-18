@@ -6,3 +6,7 @@
 - 保留候选规划和官方 APP 实时查询两个可独立安装的 Skill。
 - 明确与未公开商业项目、通用航司自动化的边界。
 - 完成公开仓库脱敏和发布 ZIP 重打包。
+
+English: Split the HNA FlyFly line from the former travel automation repository,
+kept planning and safe official-app query as independent Skills, clarified the
+unpublished-product boundary, and rebuilt sanitized release ZIPs.
