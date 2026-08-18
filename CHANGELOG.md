@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2
+
+- 全部公开技术文档增加英文对应说明，保持中文优先。
+- 更新两个 Skill 的运行时版本和发布 ZIP。
+
+English: Added complete English counterparts to the Chinese-first public technical
+documentation and refreshed both Skill versions and release ZIPs.
+
 ## 0.1.1
 
 - 从综合旅游自动化仓库拆出海航飞飞乐独立产品线。

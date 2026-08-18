@@ -1,8 +1,8 @@
 {
   "name": "hna-flyfly-query-operator",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "edition": "hna-query-control",
-  "bundled_core": "android-a11y-core@0.1.1",
+  "bundled_core": "android-a11y-core@0.1.2",
   "public_entrypoint": "SKILL.md",
   "agent_entrypoint": "scripts/a11y_flight_runner.py",
   "personal_data_embedded": false
